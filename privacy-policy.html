@@ -21,7 +21,7 @@
 </head>
 <body>
   <h1>PocketSom Privacy Policy</h1>
-  <p class="updated">Last updated: June 2026</p>
+  <p class="updated">Last updated: December 2026</p>
 
   <p>
     PocketSom ("we," "us," "the app") is a wine-recommendation companion.
@@ -40,9 +40,12 @@
       profile we derive from them. This is the core of the app — it powers
       your recommendations.</li>
     <li><strong>Photos you provide.</strong> Bottle and wine-list photos
-      you choose to capture or upload. These are sent to our AI provider to
-      identify the wine or read the menu, and are not retained long-term on
-      our servers after processing.</li>
+      you choose to capture or upload. In the version for iOS 27
+      and later, Apple Intelligence reads them on your iPhone or on Apple's
+      Private Cloud Compute, and they are not sent to our servers. In
+      earlier versions, they are sent through our servers to our AI
+      provider, Anthropic, and are not retained long-term on our servers after
+      processing.</li>
     <li><strong>Voice input.</strong> If you use voice tasting notes or
       voice dictation, audio is transcribed to text. On supported devices
       this happens entirely on-device; on older devices it may use Apple's
@@ -53,6 +56,11 @@
   <h2>How we use it</h2>
   <ul>
     <li>To generate and personalize your wine recommendations.</li>
+    <li>To grow our shared wine catalog. When you save a tasting note from a
+      bottle photo, or scan a wine list, we may add those wines' names,
+      producers, regions, countries and types to the catalog everyone uses.
+      We never add your photo, your notes or anything that identifies
+      you.</li>
     <li>To save your library (favorites, wishlist, tasting notes) and sync
       it across your devices.</li>
     <li>To operate, secure, and improve the app.</li>
@@ -65,8 +73,12 @@
     <li><strong>Supabase</strong> — hosts our database and authentication.
       Your account and taste data are stored here, protected by per-user
       access controls.</li>
-    <li><strong>Anthropic</strong> — provides the AI (Claude) that
-      generates recommendations and analyzes the photos you submit.</li>
+    <li><strong>Apple Intelligence</strong> — generates recommendations and
+      chat replies and reads the photos you submit, on your iPhone or on
+      Apple's Private Cloud Compute, in the version for iOS 27 and later.</li>
+    <li><strong>Anthropic</strong> — provides the AI (Claude) that does this
+      in earlier versions. The version for iOS 27 and later does not use
+      Anthropic.</li>
     <li><strong>Apple &amp; Google</strong> — provide sign-in.</li>
   </ul>
   <p>These providers process data on our behalf under their own security
